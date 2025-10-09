@@ -1,0 +1,57 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo em andamento</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <section class="dados_do_jogo">
+        <p id="placar">Pontuação: 0/8</p>
+        <p id="dificuldade"></p>
+        <p id="tempo"></p>
+    </section>
+    <section class="imagens">
+        <div>
+            <img src="../img/ilha.jpg" id="img1" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img2" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img3" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img4" onclick="virar_img(this.id)">
+        </div>
+        <div>
+            <img src="../img/ilha.jpg" id="img5" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img6" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img7" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img8" onclick="virar_img(this.id)">
+        </div>
+        <div>
+            <img src="../img/ilha.jpg" id="img9" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img10" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img11" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img12" onclick="virar_img(this.id)">
+        </div>
+        <div>
+            <img src="../img/ilha.jpg" id="img13" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img14" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img15" onclick="virar_img(this.id)">
+            <img src="../img/ilha.jpg" id="img16" onclick="virar_img(this.id)">
+        </div>
+
+        <div id="fim_de_jogo">
+            <section>
+                <p id="resultado_do_jogo"></p>
+            </section>
+            <section>
+                <button><a href="../index.html">tela inicial</a></button>
+                <button onclick="reiniciar()">jogar novamente</button>
+            </section>
+        </div>
+
+    </section>
+    <section id="botoes_inferior">
+        <button><a href="../index.html">sair</a></button>
+        <button onclick="reiniciar()">reiniciar</button>
+    </section>
+</body>
+<script src="../js/script.js"></script>
+</html>

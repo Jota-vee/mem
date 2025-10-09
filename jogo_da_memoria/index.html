@@ -1,0 +1,41 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela inicial</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="menu">
+        <div class="nome_jogo">
+            <p>Jogo da memoria tunado</p>
+        </div>
+        <p>Esta é a pior coisa que você irá jogar hoje</p>
+
+        <label for="modo">Modo de jogo</label>
+        <select id="modo">
+            <option value="1">sou um lobo solitario</option>
+            <option value="2">sou um tigre sociavel</option>
+            </option>
+        </select>
+
+        <label for="tempo">Controle de tempo</label>
+        <select id="tempo">
+            <option value="90">90 s</option>
+            <option value="60">60 s</option>
+            <option value="3">30 s</option>
+        </select>
+
+        <label for="dificuldade">Dificuldade</label>
+        <select id="dificuldade">
+            <option value="facil">tenho problemas cognitivos</option>
+            <option value="normal">não possuo nenhum problema mental</option>
+            <option value="dificil">temho um intelecto avançado</option>
+            <option value="impossivel">não tenho nada pra fazer</option>
+        </select>
+        <div id="descricao">toda vez que o jogador clicar em uma imagem, irá ser revelado a posição de seu par</div>
+        <a href="html/gameplay.html"><button onclick="dados_iniciais()">Começar</button></a>
+    </section>
+</body>
+<script src="js/tela_inicial.js"></script>
+</html>
